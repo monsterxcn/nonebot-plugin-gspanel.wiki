@@ -15,3 +15,6 @@ Welcome to the nonebot-plugin-gspanel wiki!
 <img src="https://user-images.githubusercontent.com/22407052/201596343-45d1aa2d-4c0d-4e74-927b-8d8b39da4ef4.png" height="400px"> <img src="https://user-images.githubusercontent.com/22407052/201596604-5fc123ad-a0bb-4c33-851f-cd5f25907ab0.png" height="400px"> <img src="https://user-images.githubusercontent.com/22407052/201609330-3894474c-c7a9-4d18-9896-c4ca06b8f1c2.png" height="400px">
 
 
+（粘贴 README.md 图片以获取链接
+
+<img src="https://user-images.githubusercontent.com/22407052/201661930-f9ecdfe0-e278-4641-a012-cf090da6b6c7.PNG" height="400px"> <img src="https://user-images.githubusercontent.com/22407052/201662130-2b3bdcd3-acaa-4b59-9c88-3e50fa1887f3.PNG" height="400px"> <img src="https://user-images.githubusercontent.com/22407052/201667744-decfdf25-c889-4a65-bbe0-94e194fe8d82.PNG" height="400px">
